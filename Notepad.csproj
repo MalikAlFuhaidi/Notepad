@@ -54,6 +54,9 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
@@ -62,6 +65,7 @@
     <Compile Include="Properties\Resources.Designer.cs">
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
     </Compile>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
@@ -75,6 +79,84 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\help.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\InformationIcon.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\window-new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\window-new1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\save.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_save.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\b_close.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\b_undo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\copy.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ic_menu_cut.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_Paste.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\redo%402x.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn_list_select.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ic_menu_delete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ic_dialog_time.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn_zoom_down_pressed.9.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn_zoom_up_pressed.9.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\status_bar_item_background_focus.9.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\align_right_1Ra_icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\brand_family_24dp_5f6368_fill0_wght400_grad0_opsz24_9f4_icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\exit_to_app_24dp_5F6368_FILL0_wght400_GRAD0_opsz24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_open_24dp_5f6368_fill0_wght400_grad0_opsz24_qEq_icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\format_color_fill_24dp_5f6368_fill0_wght400_grad0_opsz24_sap_icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\format_color_fill_24dp_5f6368_fill0_wght400_grad0_opsz24_sap_icon1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\format_DM2_icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\left_align_oEy_icon.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
